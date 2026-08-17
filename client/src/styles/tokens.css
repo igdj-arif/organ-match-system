@@ -1,0 +1,49 @@
+:root {
+  /* ---- Color: clinical teal + coral pulse accent ---- */
+  --color-bg: #F5F8F7;
+  --color-surface: #FFFFFF;
+  --color-surface-sunken: #EFF4F2;
+  --color-primary: #0E5E52;
+  --color-primary-dark: #093D35;
+  --color-primary-light: #E3F1EC;
+  --color-primary-tint: #CFE9E1;
+  --color-accent: #FF6B4A;
+  --color-accent-dark: #DC4E2E;
+  --color-accent-light: #FFE7E0;
+  --color-text: #16231F;
+  --color-text-muted: #5C6E68;
+  --color-text-faint: #8A9B95;
+  --color-border: #DEE7E3;
+  --color-border-strong: #C4D3CD;
+
+  /* Urgency scale */
+  --urgency-critical: #D8402E;
+  --urgency-critical-bg: #FBE7E4;
+  --urgency-high: #C97A16;
+  --urgency-high-bg: #FBEEDA;
+  --urgency-medium: #1D6FBF;
+  --urgency-medium-bg: #E3EFFA;
+  --urgency-low: #4C8073;
+  --urgency-low-bg: #E5EFEB;
+
+  --success: #1E8A5F;
+  --success-bg: #E1F3EA;
+  --danger: #D8402E;
+  --danger-bg: #FBE7E4;
+
+  /* ---- Type ---- */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', 'SFMono-Regular', Menlo, monospace;
+
+  /* ---- Layout ---- */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+  --shadow-sm: 0 1px 2px rgba(16, 35, 30, 0.06);
+  --shadow-md: 0 6px 20px rgba(16, 35, 30, 0.08);
+  --shadow-lg: 0 16px 40px rgba(16, 35, 30, 0.14);
+  --container-max: 1180px;
+  --nav-height: 72px;
+}

@@ -1,0 +1,45 @@
+@import "./tokens.css";
+
+.tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--color-border);
+}
+.tab-btn {
+  border: none;
+  background: none;
+  padding: 10px 4px;
+  margin-right: 20px;
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  position: relative;
+  top: 1px;
+}
+.tab-btn.active {
+  color: var(--color-primary-dark);
+  border-bottom: 2px solid var(--color-primary);
+}
+.request-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px;
+  flex-wrap: wrap;
+}
+.request-row + .request-row {
+  border-top: 1px solid var(--color-border);
+}
+.request-who {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.request-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}

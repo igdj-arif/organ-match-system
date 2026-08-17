@@ -1,0 +1,32 @@
+@import "./tokens.css";
+
+.auth-shell {
+  min-height: calc(100vh - var(--nav-height));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 20px;
+  background:
+    radial-gradient(circle at 15% 10%, var(--color-primary-light) 0%, transparent 45%),
+    var(--color-bg);
+}
+.auth-card {
+  width: 100%;
+  max-width: 460px;
+  padding: 40px;
+}
+.auth-head {
+  text-align: center;
+  margin-bottom: 28px;
+}
+.auth-head .brand-mark {
+  margin: 0 auto 16px;
+}
+.auth-head h1 { font-size: 1.6rem; margin-bottom: 6px; }
+.auth-head p { color: var(--color-text-muted); margin: 0; }
+.auth-foot {
+  text-align: center;
+  margin-top: 22px;
+  font-size: 0.88rem;
+  color: var(--color-text-muted);
+}

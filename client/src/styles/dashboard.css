@@ -1,0 +1,38 @@
+@import "./tokens.css";
+
+.dash-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+.profile-alert {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.dash-list-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+.dash-list-item:last-child { border-bottom: none; }
+.dash-list-item .who {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.dash-list-item .who-meta {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+.side-card + .side-card { margin-top: 20px; }
+
+@media (max-width: 900px) {
+  .dash-grid { grid-template-columns: 1fr; }
+}
